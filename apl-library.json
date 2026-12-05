@@ -1,0 +1,20 @@
+{
+  "name": "gpsoauth",
+  "package": "gpsoauth",
+  "version": "1.0.0",
+  "title": "مكتبة gpsoauth — مكتبة gpsoauth للغة APL للغة APL",
+  "description": "مكتبة gpsoauth للغة APL. كلمات عربية للغة APL تلف حزمة gpsoauth.",
+  "entry": "gpsoauth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gpsoauth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gpsoauth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gpsoauth"
+}
